@@ -2,7 +2,7 @@ module github.com/go-steer/mast
 
 go 1.26.6
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/anthropics/anthropic-sdk-go v1.84.0

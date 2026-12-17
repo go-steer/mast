@@ -12,6 +12,11 @@ Security fixes only from here, on v0.10.x — see the notice under v0.10.0.
   listeners, the A2A client, MCP auth), so the required `hygiene` check failed
   on every PR. go.mod's `toolchain` line and both Dockerfile `GO_VERSION`
   pins move to 1.26.11; core-models moved for the same advisory in v0.15.3.
+- **mast builds on Go 1.26.12, the latest 1.26 patch,** and the ax example on
+  Go 1.27.5. go.mod's `toolchain` line and both Dockerfile `GO_VERSION` pins
+  move from 1.26.11, and the ax example's `AX_GO_VERSION` from 1.27.1, so the
+  binaries and images carry that release's security fixes. go.mod's `go`
+  directive is unchanged.
 
 ### Changed
 
