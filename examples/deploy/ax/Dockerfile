@@ -21,8 +21,8 @@
 # out of mast's go.mod.
 
 # AX's go.mod needs a newer toolchain than mast's, hence separate stages.
-ARG AX_GO_VERSION=1.27.1
-ARG GO_VERSION=1.26.11
+ARG AX_GO_VERSION=1.27.5
+ARG GO_VERSION=1.26.12
 
 # ---- AX runner ----
 FROM --platform=$BUILDPLATFORM golang:${AX_GO_VERSION}-alpine AS ax-runner
