@@ -17,6 +17,11 @@ Security fixes only from here, on v0.10.x — see the notice under v0.10.0.
   move from 1.26.11, and the ax example's `AX_GO_VERSION` from 1.27.1, so the
   binaries and images carry that release's security fixes. go.mod's `go`
   directive is unchanged.
+- **`golang.org/x/net` v0.64.0, from v0.60.0, for GO-2026-7051 and
+  GO-2026-7052** (CPU exhaustion in IDNA processing, and in HTTP/2 when
+  forwarding many trailers). govulncheck finds both reachable through mast's
+  HTTP clients (the MCP transport among them), so the required `hygiene`
+  check failed. `x/crypto`, `x/sync`, `x/sys` and `x/text` move with it.
 
 ### Changed
 
